@@ -1,0 +1,48 @@
+@use '@/styles/variables.scss' as *;
+
+.statCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.statValue {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: $spacing-xs;
+}
+
+.valueNumber {
+  font-size: 56rpx;
+  font-weight: $font-weight-bold;
+  line-height: 1.1;
+}
+
+.valueUnit {
+  font-size: $font-size-sm;
+  margin-left: $spacing-xs;
+  font-weight: $font-weight-medium;
+}
+
+.statLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.statTrend {
+  margin-top: $spacing-xs;
+}
+
+.trendUp {
+  color: $color-success;
+  font-size: $font-size-xs;
+}
+
+.trendDown {
+  color: $color-error;
+  font-size: $font-size-xs;
+}
